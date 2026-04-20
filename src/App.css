@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  font-family: 'Lora', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #F9EBC8;
+  color: #3B1F07;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #8B5E3C !important;
+}
+
+/* Scrollbar sutil, estilo pergaminho */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F0D9A844;
+}
+::-webkit-scrollbar-thumb {
+  background: #8B5E3C88;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8B5E3C;
+}
+
+/* Animação do marcador "novo parque" */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+/* Leaflet — ajustes de z-index para não brigar com modais */
+.leaflet-container {
+  z-index: 1;
+}
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 10px !important;
+}
+
+.custom-marker {
+  background: transparent !important;
+  border: none !important;
+}
